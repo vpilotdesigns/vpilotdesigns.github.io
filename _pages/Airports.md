@@ -23,6 +23,13 @@ toc: true
   <br></p>
 {% include figure image_path="/assets/images/2024/SKAR/06.jpg" alt="mpto" caption="El Eden Intl Airport - Armenia, Colombia for MSFS 2024" %}
 
+## Costa Rica
+
+### [MROC - Juan Santamaria Intl Airport - San Jose, Costa Rica](https://vpilotdesigns.github.io/MROC2024/)
+<p><a href="https://vpilotdesigns.github.io/MROC2024/"><strong>Galeria/Gallery</strong></a><br>
+  <br></p>
+{% include figure image_path="/assets/images/2024/MROC/00.jpg" alt="mroc" caption="Juan Santamaria Intl Airport - San Jose, Costa Rica for MSFS 2024" %}
+
 # Microsoft Flight Simulator (2020)
 
 ## Colombia
