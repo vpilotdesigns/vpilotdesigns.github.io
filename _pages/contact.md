@@ -1,21 +1,16 @@
-
 ---
 permalink: /contact/
 title: "Contact"
 layout: single
 ---
 
-<div class="support-form">
+<div class="support-form" style="width: 100%; margin: 0 auto;">
   <iframe
-    aria-label="V Pilot Designs Support Form"
-    src="https://forms.zoho.com/vpilotdesigns1/form/ContactSupportForm"
-    width="100%"
-    height="1100"
+    aria-label="Contact/Support Form"
+    src="https://forms.zohopublic.com/vpilotdesigns1/form/ContactSupportForm/formperma/eJ3Z_2ksak1nBEER6kVh86ufZSLmkFT1xyUCCLo7Vfw"
     frameborder="0"
-    marginheight="0"
-    marginwidth="0"
     scrolling="auto"
-    style="border: none; max-width: 100%;"
+    style="display: block; width: 100%; height: 1400px; border: none;"
   ></iframe>
 </div>
 
